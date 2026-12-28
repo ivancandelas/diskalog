@@ -3,7 +3,7 @@ ID = io.github.ivancandelas.Diskalog
 SHARE = $(DESTDIR)$(PREFIX)/share
 APP = $(SHARE)/diskalog-app
 
-.PHONY: run check check-core check-ui translations install uninstall flatpak appimage
+.PHONY: run check check-core check-ui translations install uninstall flatpak appimage release
 
 run:
 	python3 -m diskalog
@@ -52,3 +52,6 @@ flatpak:
 
 appimage:
 	packaging/appimage/build.sh
+
+release:
+	packaging/release.sh "$(VERSION)"

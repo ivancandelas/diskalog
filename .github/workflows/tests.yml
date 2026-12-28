@@ -1,0 +1,36 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            python3-gi python3-gi-cairo python3-pil python3-mutagen pyflakes3 \
+            gir1.2-gtk-4.0 gir1.2-adw-1 gir1.2-gst-plugins-base-1.0 gir1.2-poppler-0.18 \
+            gstreamer1.0-plugins-base gstreamer1.0-plugins-good libarchive13t64 libarchive-tools \
+            genisoimage xvfb xauth dbus adwaita-icon-theme shared-mime-info gettext \
+            desktop-file-utils appstream fonts-dejavu-core
+      - name: Static checks
+        run: |
+          pyflakes3 diskalog tests packaging
+          for po in po/*.po; do msgfmt -c -o /dev/null "$po"; done
+          desktop-file-validate data/*.desktop
+          appstreamcli validate --no-net data/*.metainfo.xml
+      - name: Core tests
+        run: /usr/bin/python3 -m unittest -v tests.test_core
+      - name: Interface tests
+        run: PATH=/usr/bin:$PATH tests/run_ui.sh

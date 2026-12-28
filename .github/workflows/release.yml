@@ -1,0 +1,91 @@
+# Pushing a tag like v1.2.3 tests, builds the packages and publishes the release.
+# "make release VERSION=1.2.3" prepares that tag. Run by hand, it only builds.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  version:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: The tag must match the version of the program
+        if: github.ref_type == 'tag'
+        run: |
+          version=$(sed -n 's/^__version__ = "\(.*\)"/\1/p' diskalog/__init__.py)
+          test "$GITHUB_REF_NAME" = "v$version"
+
+  tests:
+    needs: version
+    uses: ./.github/workflows/tests.yml
+
+  appimage:
+    needs: version
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - run: make appimage
+      - name: Try it on a system without GTK
+        run: |
+          docker run --rm -v "$PWD/dist:/dist:ro" debian:13 sh -c '
+            cd /tmp && /dist/*.AppImage --appimage-extract >/dev/null
+            APPDIR=/tmp/squashfs-root
+            sed "s/-m diskalog/-c \"import diskalog.probe, diskalog.scanner, PIL.Image, mutagen; from diskalog import libarchive; assert libarchive.available()\"/" \
+              $APPDIR/AppRun > $APPDIR/check && HOME=/tmp APPDIR=$APPDIR sh $APPDIR/check'
+      - uses: actions/upload-artifact@v7
+        with:
+          name: appimage
+          path: dist/*.AppImage
+          if-no-files-found: error
+
+  flatpak:
+    needs: version
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install Flatpak and the runtime
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends flatpak ostree desktop-file-utils shared-mime-info librsvg2-common
+          flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+          flatpak install --user -y --noninteractive flathub org.gnome.Platform//49
+      - run: make flatpak
+      - uses: actions/upload-artifact@v7
+        with:
+          name: flatpak
+          path: dist/*.flatpak
+          if-no-files-found: error
+
+  release:
+    if: github.ref_type == 'tag'
+    needs: [tests, appimage, flatpak]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v8
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The checkout leaves annotated tags without their message.
+          git fetch --force origin "refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"
+          (cd dist && sha256sum -- * > SHA256SUMS)
+          packaging/release-notes.sh "$GITHUB_REF_NAME" > notes.md
+          cat notes.md
+          gh release create "$GITHUB_REF_NAME" dist/* --verify-tag \
+            --title "Diskalog ${GITHUB_REF_NAME#v}" --notes-file notes.md

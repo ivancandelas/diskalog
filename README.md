@@ -2,6 +2,8 @@
 
 *[Español](README.es.md)*
 
+[![Tests](https://github.com/ivancandelas/diskalog/actions/workflows/tests.yml/badge.svg)](https://github.com/ivancandelas/diskalog/actions/workflows/tests.yml)
+
 Catalog your disks (USB, external, CD/DVD, folders, network drives) and browse and search them
 while they are disconnected. It continues the idea of GTKtalog (1999–2005) with Python, GTK 4,
 libadwaita and SQLite.
@@ -16,7 +18,12 @@ libadwaita and SQLite.
 - Imports the catalogs of the original GTKtalog (formats 3 and 4.0). Exports to CSV and HTML.
 - English, Spanish, French, German, Italian and Brazilian Portuguese.
 
-## Use
+## Install
+
+Download the AppImage (runs without installing) or the Flatpak from the
+[latest release](https://github.com/ivancandelas/diskalog/releases/latest).
+
+### From the source code
 
 Requires Python 3.12, PyGObject, GTK 4.14 and libadwaita 1.5 or later. On Ubuntu 24.04:
 
@@ -44,6 +51,7 @@ anything important.
     make translations   # update po/ and compile the translations
     make flatpak        # dist/*.flatpak (needs the org.gnome.Platform//49 runtime)
     make appimage       # dist/*.AppImage (needs docker)
+    make release VERSION=1.2.3   # version, commit and tag; pushing the tag publishes it
 
 Translations other than Spanish have not been reviewed by native speakers. Corrections are
 welcome in `po/`.

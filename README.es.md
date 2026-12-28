@@ -8,7 +8,12 @@ libadwaita y SQLite.
 
 ![Contenido de un disco](docs/browse.png)
 
-## Usar
+## Instalar
+
+Descargue el AppImage (se ejecuta sin instalar) o el Flatpak de la
+[última versión](https://github.com/ivancandelas/diskalog/releases/latest).
+
+### Desde el código
 
 Requiere Python 3.12, PyGObject, GTK 4.14 y libadwaita 1.5 o posteriores. En Ubuntu 24.04:
 
@@ -54,6 +59,7 @@ compatibles.
 
     make flatpak        # dist/*.flatpak (requiere el entorno org.gnome.Platform//49)
     make appimage       # dist/*.AppImage (requiere docker)
+    make release VERSION=1.2.3   # versión, commit y etiqueta; al subir la etiqueta se publica
 
 - `diskalog/catalog.py`: base de datos y búsqueda. `scanner.py` y `archives.py`: lectura de discos.
 - `probe.py`: detalles y miniaturas, en un proceso aparte por si un archivo dañado lo bloquea.
