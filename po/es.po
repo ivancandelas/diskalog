@@ -1,0 +1,772 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Diskalog\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-28 10:18-0600\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: diskalog/catalog.py:124
+msgid "The file already exists."
+msgstr "El archivo ya existe."
+
+#: diskalog/catalog.py:127
+#, python-format
+msgid "The catalog does not exist: %s"
+msgstr "El catálogo no existe: %s"
+
+#: diskalog/catalog.py:143 diskalog/catalog.py:153
+msgid "This file is not a Diskalog catalog."
+msgstr "Este archivo no es un catálogo de Diskalog."
+
+#: diskalog/catalog.py:155
+msgid "This catalog was made with a newer version of Diskalog."
+msgstr "Este catálogo se creó con una versión más reciente de Diskalog."
+
+#: diskalog/catalog.py:280
+#, python-format
+msgid "Invalid regular expression: %s"
+msgstr "Expresión regular no válida: %s"
+
+#: diskalog/catalog.py:339
+msgid "Unnamed disk"
+msgstr "Disco sin nombre"
+
+#: diskalog/catalog.py:358
+msgid "The category needs a name."
+msgstr "La categoría necesita un nombre."
+
+#: diskalog/catalog.py:362
+msgid "There is already a category with that name."
+msgstr "Ya existe una categoría con ese nombre."
+
+#: diskalog/details.py:16
+msgid "Dimensions"
+msgstr "Dimensiones"
+
+#: diskalog/details.py:18
+msgid "Duration"
+msgstr "Duración"
+
+#: diskalog/details.py:19
+msgid "Title"
+msgstr "Título"
+
+#: diskalog/details.py:19
+msgid "Author"
+msgstr "Autor"
+
+#: diskalog/details.py:19
+msgid "Album"
+msgstr "Álbum"
+
+#: diskalog/details.py:20
+msgid "Year"
+msgstr "Año"
+
+#: diskalog/details.py:20
+msgid "Genre"
+msgstr "Género"
+
+#: diskalog/details.py:20
+msgid "Taken on"
+msgstr "Tomada el"
+
+#: diskalog/details.py:21
+msgid "Camera"
+msgstr "Cámara"
+
+#: diskalog/details.py:21
+msgid "Video format"
+msgstr "Formato de video"
+
+#: diskalog/details.py:22
+msgid "Pages"
+msgstr "Páginas"
+
+#: diskalog/export.py:25
+#, python-format
+msgid "The file could not be written: %s"
+msgstr "No se pudo escribir el archivo: %s"
+
+#: diskalog/export.py:43 diskalog/ui/dialogs.py:197 diskalog/ui/window.py:39
+msgid "Disk"
+msgstr "Disco"
+
+#: diskalog/export.py:43 diskalog/export.py:72
+msgid "Path"
+msgstr "Ruta"
+
+#: diskalog/export.py:43
+msgid "Kind"
+msgstr "Clase"
+
+#: diskalog/export.py:43 diskalog/export.py:72 diskalog/ui/dialogs.py:190
+#: diskalog/ui/dialogs.py:199 diskalog/ui/window.py:218
+msgid "Size"
+msgstr "Tamaño"
+
+#: diskalog/export.py:43 diskalog/export.py:72 diskalog/ui/dialogs.py:200
+#: diskalog/ui/window.py:220
+msgid "Modified"
+msgstr "Modificado"
+
+#: diskalog/export.py:43 diskalog/export.py:72 diskalog/ui/dialogs.py:223
+#: diskalog/ui/window.py:222
+msgid "Category"
+msgstr "Categoría"
+
+#: diskalog/export.py:44 diskalog/export.py:73 diskalog/ui/dialogs.py:232
+#: diskalog/ui/window.py:223
+msgid "Description"
+msgstr "Descripción"
+
+#: diskalog/export.py:44 diskalog/ui/dialogs.py:207
+msgid "Information"
+msgstr "Información"
+
+#: diskalog/legacy.py:63
+msgid ""
+"This catalog comes from a very old GTKtalog and its format is not supported. "
+"Open it and save it with GTKtalog 0.10 first."
+msgstr ""
+"Este catálogo es de un GTKtalog muy antiguo y su formato no es compatible. "
+"Ábralo y guárdelo antes con GTKtalog 0.10."
+
+#: diskalog/legacy.py:65
+msgid "This file is not a catalog of the original GTKtalog."
+msgstr "Este archivo no es un catálogo del GTKtalog original."
+
+#: diskalog/legacy.py:81
+msgid "The catalog is damaged and was not imported."
+msgstr "El catálogo está dañado y no se importó."
+
+#: diskalog/legacy.py:120
+msgid "unnamed"
+msgstr "sin nombre"
+
+#: diskalog/scanner.py:93
+#, python-format
+msgid "The folder cannot be read: %s"
+msgstr "No se puede leer la carpeta: %s"
+
+#: diskalog/scanner.py:214
+msgid "The disk was disconnected during the scan."
+msgstr "El disco se desconectó durante el escaneo."
+
+#: diskalog/scanner.py:216
+msgid "The folder is empty. Is the disk mounted?"
+msgstr "La carpeta está vacía. ¿Está montado el disco?"
+
+#: diskalog/ui/app.py:50
+msgid "My catalog"
+msgstr "Mi catálogo"
+
+#: diskalog/ui/app.py:120
+msgid ""
+"Catalog your disks and browse them while they are disconnected.\n"
+"\n"
+"Based on the original GTKtalog (1999–2005)."
+msgstr ""
+"Catalogue sus discos y explórelos aunque estén desconectados.\n"
+"\n"
+"Basado en el GTKtalog original (1999–2005)."
+
+#: diskalog/ui/app.py:125
+msgid "Original GTKtalog"
+msgstr "GTKtalog original"
+
+#: diskalog/ui/dialogs.py:26 diskalog/ui/dialogs.py:344 diskalog/ui/tasks.py:55
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: diskalog/ui/dialogs.py:43
+msgid "Update Disk"
+msgstr "Actualizar disco"
+
+#: diskalog/ui/dialogs.py:43 diskalog/ui/window.py:100
+msgid "Add Disk"
+msgstr "Añadir disco"
+
+#: diskalog/ui/dialogs.py:50
+msgid "Where to read from"
+msgstr "De dónde leer"
+
+#: diskalog/ui/dialogs.py:51
+msgid "Categories and descriptions are kept for the files that still exist."
+msgstr ""
+"Se conservan las categorías y descripciones de los archivos que sigan "
+"existiendo."
+
+#: diskalog/ui/dialogs.py:57
+msgid "Choose Folder…"
+msgstr "Elegir carpeta…"
+
+#: diskalog/ui/dialogs.py:64 diskalog/ui/dialogs.py:184
+msgid "Disk name"
+msgstr "Nombre del disco"
+
+#: diskalog/ui/dialogs.py:66
+msgid "Eject when finished"
+msgstr "Expulsar al terminar"
+
+#: diskalog/ui/dialogs.py:70
+msgid "What to read"
+msgstr "Qué leer"
+
+#: diskalog/ui/dialogs.py:73
+msgid "Look inside archives"
+msgstr "Mirar dentro de los comprimidos"
+
+#: diskalog/ui/dialogs.py:74
+msgid "Lists the contents of zip, tar, 7z, rar, deb, rpm and iso files"
+msgstr "Lista el contenido de archivos zip, tar, 7z, rar, deb, rpm e iso"
+
+#: diskalog/ui/dialogs.py:75
+msgid "Details of photos, music, video and PDF"
+msgstr "Detalles de fotos, música, video y PDF"
+
+#: diskalog/ui/dialogs.py:76
+msgid "Size, duration, author, camera… They can be searched"
+msgstr "Tamaño, duración, autor, cámara… Se pueden buscar"
+
+#: diskalog/ui/dialogs.py:77
+msgid "Thumbnails"
+msgstr "Miniaturas"
+
+#: diskalog/ui/dialogs.py:78
+msgid "The catalog grows about 10 MB per 1,000 pictures"
+msgstr "El catálogo crece unos 10 MB por cada 1000 imágenes"
+
+#: diskalog/ui/dialogs.py:79
+msgid "Fingerprints"
+msgstr "Huellas"
+
+#: diskalog/ui/dialogs.py:80
+msgid "Finds duplicates by content. Slower: reads a part of every file"
+msgstr ""
+"Encuentra duplicados por contenido. Más lento: lee una parte de cada archivo"
+
+#: diskalog/ui/dialogs.py:90
+msgid "Update"
+msgstr "Actualizar"
+
+#: diskalog/ui/dialogs.py:90
+msgid "Scan"
+msgstr "Escanear"
+
+#: diskalog/ui/dialogs.py:129
+msgid "Choose Folder"
+msgstr "Elegir carpeta"
+
+#: diskalog/ui/dialogs.py:167
+msgid "Properties"
+msgstr "Propiedades"
+
+#: diskalog/ui/dialogs.py:188
+msgid "Contents"
+msgstr "Contenido"
+
+#: diskalog/ui/dialogs.py:188
+#, python-format
+msgid "%(files)d files, %(dirs)d folders"
+msgstr "%(files)d archivos, %(dirs)d carpetas"
+
+#: diskalog/ui/dialogs.py:191
+msgid "Free space"
+msgstr "Espacio libre"
+
+#: diskalog/ui/dialogs.py:193
+msgid "Scanned from"
+msgstr "Escaneado desde"
+
+#: diskalog/ui/dialogs.py:193
+msgid "Scanned on"
+msgstr "Escaneado el"
+
+#: diskalog/ui/dialogs.py:197 diskalog/ui/window.py:216
+msgid "Name"
+msgstr "Nombre"
+
+#: diskalog/ui/dialogs.py:198 diskalog/ui/window.py:39
+msgid "Folder"
+msgstr "Carpeta"
+
+#: diskalog/ui/dialogs.py:201
+msgid "Points to"
+msgstr "Apunta a"
+
+#: diskalog/ui/dialogs.py:203 diskalog/ui/tasks.py:94 diskalog/ui/window.py:656
+#, python-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d elemento"
+msgstr[1] "%d elementos"
+
+#: diskalog/ui/dialogs.py:220
+msgid "None"
+msgstr "Ninguna"
+
+#: diskalog/ui/dialogs.py:222
+msgid "Several values"
+msgstr "Varios valores"
+
+#: diskalog/ui/dialogs.py:226 diskalog/ui/dialogs.py:291
+msgid "New category"
+msgstr "Categoría nueva"
+
+#: diskalog/ui/dialogs.py:231
+msgid "Description (several values)"
+msgstr "Descripción (varios valores)"
+
+#: diskalog/ui/dialogs.py:236
+msgid "Apply to everything inside"
+msgstr "Aplicar a todo el contenido"
+
+#: diskalog/ui/dialogs.py:237
+msgid "Replaces the category and description of its contents"
+msgstr "Reemplaza la categoría y la descripción de lo que contiene"
+
+#: diskalog/ui/dialogs.py:242
+msgid "Save"
+msgstr "Guardar"
+
+#: diskalog/ui/dialogs.py:282
+msgid "Categories"
+msgstr "Categorías"
+
+#: diskalog/ui/dialogs.py:302
+#, python-format
+msgid "Used by %d item"
+msgid_plural "Used by %d items"
+msgstr[0] "La usa %d elemento"
+msgstr[1] "La usan %d elementos"
+
+#: diskalog/ui/dialogs.py:306
+msgid "Delete category"
+msgstr "Eliminar categoría"
+
+#: diskalog/ui/dialogs.py:335
+#, python-format
+msgid "Delete “%s”?"
+msgstr "¿Eliminar «%s»?"
+
+#: diskalog/ui/dialogs.py:336
+#, python-format
+msgid "%d item will be left without a category."
+msgid_plural "%d items will be left without a category."
+msgstr[0] "%d elemento quedará sin categoría."
+msgstr[1] "%d elementos quedarán sin categoría."
+
+#: diskalog/ui/dialogs.py:338
+msgid "Delete"
+msgstr "Eliminar"
+
+#: diskalog/ui/duplicates.py:24
+msgid "Duplicates"
+msgstr "Duplicados"
+
+#: diskalog/ui/duplicates.py:29
+msgid "Same name and size"
+msgstr "Mismo nombre y tamaño"
+
+#: diskalog/ui/duplicates.py:29
+msgid "Same content"
+msgstr "Mismo contenido"
+
+#: diskalog/ui/duplicates.py:31
+msgid "Any size"
+msgstr "Cualquier tamaño"
+
+#: diskalog/ui/duplicates.py:31
+#, python-format
+msgid "Over %s"
+msgstr "Más de %s"
+
+#: diskalog/ui/duplicates.py:32
+msgid "Only between different disks"
+msgstr "Solo entre discos distintos"
+
+#: diskalog/ui/duplicates.py:52
+msgid "No Duplicates"
+msgstr "Sin duplicados"
+
+#: diskalog/ui/duplicates.py:100
+#, python-format
+msgid "%d copy"
+msgid_plural "%d copies"
+msgstr[0] "%d copia"
+msgstr[1] "%d copias"
+
+#: diskalog/ui/duplicates.py:109
+#, python-format
+msgid "%d repeated file"
+msgid_plural "%d repeated files"
+msgstr[0] "%d archivo repetido"
+msgstr[1] "%d archivos repetidos"
+
+#: diskalog/ui/duplicates.py:111
+#, python-format
+msgid "%s in extra copies"
+msgstr "%s en copias de más"
+
+#: diskalog/ui/duplicates.py:113
+msgid "only the largest are shown"
+msgstr "solo se muestran los más grandes"
+
+#: diskalog/ui/duplicates.py:116
+#, python-format
+msgid "Not compared, because they were scanned without fingerprints: %s"
+msgstr "Sin comparar, porque se escanearon sin huellas: %s"
+
+#: diskalog/ui/duplicates.py:138 diskalog/ui/window.py:597
+msgid "Show in Its Folder"
+msgstr "Mostrar en su carpeta"
+
+#: diskalog/ui/tasks.py:18
+#, python-format
+msgid "Unexpected error: %s"
+msgstr "Error inesperado: %s"
+
+#: diskalog/ui/tasks.py:100
+msgid "Cancelling…"
+msgstr "Cancelando…"
+
+#: diskalog/ui/tasks.py:115
+msgid "Cancelled. The catalog was not changed."
+msgstr "Cancelado. El catálogo no cambió."
+
+#: diskalog/ui/window.py:39
+msgid "Link"
+msgstr "Enlace"
+
+#: diskalog/ui/window.py:39
+msgid "Unreadable"
+msgstr "Ilegible"
+
+#: diskalog/ui/window.py:44
+msgid "Archive"
+msgstr "Comprimido"
+
+#: diskalog/ui/window.py:44
+msgid "File"
+msgstr "Archivo"
+
+#: diskalog/ui/window.py:97 diskalog/ui/window.py:99
+msgid "Disks"
+msgstr "Discos"
+
+#: diskalog/ui/window.py:111
+msgid "Show Disks"
+msgstr "Mostrar discos"
+
+#: diskalog/ui/window.py:116
+msgid "Up"
+msgstr "Subir"
+
+#: diskalog/ui/window.py:119
+msgid "Main Menu"
+msgstr "Menú principal"
+
+#: diskalog/ui/window.py:121
+msgid "Search"
+msgstr "Buscar"
+
+#: diskalog/ui/window.py:124
+msgid "Show as Thumbnails"
+msgstr "Ver como miniaturas"
+
+#: diskalog/ui/window.py:137
+msgid "No Disks Yet"
+msgstr "Aún no hay discos"
+
+#: diskalog/ui/window.py:138
+msgid ""
+"Scan a disk or folder to browse and search it later, even when it is "
+"disconnected."
+msgstr ""
+"Escanee un disco o carpeta para explorarlo y buscar en él más tarde, aunque "
+"esté desconectado."
+
+#: diskalog/ui/window.py:142
+msgid "Add Disk…"
+msgstr "Añadir disco…"
+
+#: diskalog/ui/window.py:144 diskalog/ui/window.py:251
+msgid "Import Old Catalog…"
+msgstr "Importar catálogo antiguo…"
+
+#: diskalog/ui/window.py:149
+msgid "Empty Folder"
+msgstr "Carpeta vacía"
+
+#: diskalog/ui/window.py:151
+msgid "No Results"
+msgstr "Sin resultados"
+
+#: diskalog/ui/window.py:152
+msgid "Try other words or fewer filters."
+msgstr "Pruebe con otras palabras o menos filtros."
+
+#: diskalog/ui/window.py:154
+msgid "Search the Catalog"
+msgstr "Buscar en el catálogo"
+
+#: diskalog/ui/window.py:155
+msgid "Type something or choose a category."
+msgstr "Escriba algo o elija una categoría."
+
+#: diskalog/ui/window.py:168
+msgid "Search all disks"
+msgstr "Buscar en todos los discos"
+
+#: diskalog/ui/window.py:171
+msgid "Contains"
+msgstr "Contiene"
+
+#: diskalog/ui/window.py:171
+msgid "Wildcards (*, ?)"
+msgstr "Comodines (*, ?)"
+
+#: diskalog/ui/window.py:171
+msgid "Regular expression"
+msgstr "Expresión regular"
+
+#: diskalog/ui/window.py:173
+msgid "In the name"
+msgstr "En el nombre"
+
+#: diskalog/ui/window.py:173
+msgid "In description and details"
+msgstr "En la descripción y los detalles"
+
+#: diskalog/ui/window.py:173
+msgid "Everywhere"
+msgstr "En todo"
+
+#: diskalog/ui/window.py:175
+msgid "Files and folders"
+msgstr "Archivos y carpetas"
+
+#: diskalog/ui/window.py:175
+msgid "Only files"
+msgstr "Solo archivos"
+
+#: diskalog/ui/window.py:175
+msgid "Only folders"
+msgstr "Solo carpetas"
+
+#: diskalog/ui/window.py:176 diskalog/ui/window.py:736
+msgid "Any category"
+msgstr "Cualquier categoría"
+
+#: diskalog/ui/window.py:177 diskalog/ui/window.py:703
+#: diskalog/ui/window.py:738
+msgid "All disks"
+msgstr "Todos los discos"
+
+#: diskalog/ui/window.py:178
+msgid "Match case and accents"
+msgstr "Distinguir mayúsculas y acentos"
+
+#: diskalog/ui/window.py:217
+msgid "Location"
+msgstr "Ubicación"
+
+#: diskalog/ui/window.py:221
+msgid "Type"
+msgstr "Tipo"
+
+#: diskalog/ui/window.py:250
+msgid "New Catalog…"
+msgstr "Catálogo nuevo…"
+
+#: diskalog/ui/window.py:250
+msgid "Open Catalog…"
+msgstr "Abrir catálogo…"
+
+#: diskalog/ui/window.py:252
+msgid "Export to CSV…"
+msgstr "Exportar a CSV…"
+
+#: diskalog/ui/window.py:253
+msgid "Export to HTML…"
+msgstr "Exportar a HTML…"
+
+#: diskalog/ui/window.py:254
+msgid "Find Duplicates…"
+msgstr "Buscar duplicados…"
+
+#: diskalog/ui/window.py:254
+msgid "Categories…"
+msgstr "Categorías…"
+
+#: diskalog/ui/window.py:255
+msgid "About Diskalog"
+msgstr "Acerca de Diskalog"
+
+#: diskalog/ui/window.py:315
+msgid "Diskalog catalogs"
+msgstr "Catálogos de Diskalog"
+
+#: diskalog/ui/window.py:318
+msgid "All files"
+msgstr "Todos los archivos"
+
+#: diskalog/ui/window.py:343
+msgid "New Catalog"
+msgstr "Catálogo nuevo"
+
+#: diskalog/ui/window.py:343
+msgid "Catalog"
+msgstr "Catálogo"
+
+#: diskalog/ui/window.py:346
+msgid "Open Catalog"
+msgstr "Abrir catálogo"
+
+#: diskalog/ui/window.py:349
+msgid "Import Old Catalog"
+msgstr "Importar catálogo antiguo"
+
+#: diskalog/ui/window.py:353
+#, python-format
+msgid "%d disk imported"
+msgid_plural "%d disks imported"
+msgstr[0] "%d disco importado"
+msgstr[1] "%d discos importados"
+
+#: diskalog/ui/window.py:355
+msgid "Importing"
+msgstr "Importando"
+
+#: diskalog/ui/window.py:362
+msgid "Exporting"
+msgstr "Exportando"
+
+#: diskalog/ui/window.py:364
+#, python-format
+msgid "Exported to %s"
+msgstr "Exportado a %s"
+
+#: diskalog/ui/window.py:365
+msgid "Export"
+msgstr "Exportar"
+
+#: diskalog/ui/window.py:384
+#, python-format
+msgid "%d file cataloged"
+msgid_plural "%d files cataloged"
+msgstr[0] "%d archivo catalogado"
+msgstr[1] "%d archivos catalogados"
+
+#: diskalog/ui/window.py:387
+#, python-format
+msgid "%d could not be read"
+msgid_plural "%d could not be read"
+msgstr[0] "%d no se pudo leer"
+msgstr[1] "%d no se pudieron leer"
+
+#: diskalog/ui/window.py:390
+#, python-format
+msgid "%d note removed with its file"
+msgid_plural "%d notes removed with their files"
+msgstr[0] "%d nota eliminada junto con su archivo"
+msgstr[1] "%d notas eliminadas junto con sus archivos"
+
+#: diskalog/ui/window.py:399
+#, python-format
+msgid "Could not eject: %s"
+msgstr "No se pudo expulsar: %s"
+
+#: diskalog/ui/window.py:400
+#, python-format
+msgid "You can remove “%s”"
+msgstr "Ya puede retirar «%s»"
+
+#: diskalog/ui/window.py:401
+#, python-format
+msgid "Scanning “%s”"
+msgstr "Escaneando «%s»"
+
+#: diskalog/ui/window.py:410
+#, python-format
+msgid "“%s” was removed from the catalog"
+msgstr "«%s» se quitó del catálogo"
+
+#: diskalog/ui/window.py:411
+#, python-format
+msgid "Removing “%s”"
+msgstr "Quitando «%s»"
+
+#: diskalog/ui/window.py:414
+#, python-format
+msgid "Remove “%s” from the Catalog?"
+msgstr "¿Quitar «%s» del catálogo?"
+
+#: diskalog/ui/window.py:415
+msgid ""
+"Its categories and descriptions will be lost. The files on the disk itself "
+"are not touched."
+msgstr ""
+"Se perderán sus categorías y descripciones. Los archivos del disco no se "
+"tocan."
+
+#: diskalog/ui/window.py:416
+msgid "Remove"
+msgstr "Quitar"
+
+#: diskalog/ui/window.py:595
+msgid "Open"
+msgstr "Abrir"
+
+#: diskalog/ui/window.py:598
+msgid "Copy Path"
+msgstr "Copiar ruta"
+
+#: diskalog/ui/window.py:599
+msgid "Properties…"
+msgstr "Propiedades…"
+
+#: diskalog/ui/window.py:603
+msgid "Update…"
+msgstr "Actualizar…"
+
+#: diskalog/ui/window.py:604
+msgid "Remove from Catalog…"
+msgstr "Quitar del catálogo…"
+
+#: diskalog/ui/window.py:652
+#, python-format
+msgid "%d selected"
+msgid_plural "%d selected"
+msgstr[0] "%d seleccionado"
+msgstr[1] "%d seleccionados"
+
+#: diskalog/ui/window.py:660
+msgid "there are more results, narrow the search"
+msgstr "hay más resultados, acote la búsqueda"
+
+#: diskalog/ui/window.py:840
+msgid "The disk is not connected or the file is gone."
+msgstr "El disco no está conectado o el archivo ya no existe."
+
+#: diskalog/ui/window.py:855
+#, python-format
+msgid "Copied: %s"
+msgstr "Copiado: %s"
+
+#: diskalog/ui/window.py:871
+msgid "Something Went Wrong"
+msgstr "Algo salió mal"
+
+#: diskalog/ui/window.py:872
+msgid "Close"
+msgstr "Cerrar"
+
+#: diskalog/ui/window.py:877
+msgid "Cancel the current task before closing."
+msgstr "Cancele la tarea en curso antes de cerrar."

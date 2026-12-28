@@ -1,0 +1,28 @@
+#!/bin/sh
+# Point everything to the bundled files. Diskalog undoes this once it has started,
+# so the programs it opens do not notice (see diskalog/bundle.py).
+APPDIR=${APPDIR:-$(dirname "$(readlink -f "$0")")}
+export APPDIR
+usr="$APPDIR/usr"
+DISKALOG_BUNDLE_VARS=
+set_var() {
+	eval "if [ \"\${$1+x}\" ]; then export DISKALOG_HOST_$1=\"\$$1\"; fi"
+	export "$1=$2"
+	DISKALOG_BUNDLE_VARS="$DISKALOG_BUNDLE_VARS $1"
+}
+set_var XDG_DATA_DIRS "$usr/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+set_var PYTHONHOME "$usr"
+set_var PYTHONPATH "$usr/lib/diskalog"
+set_var PYTHONDONTWRITEBYTECODE 1
+set_var GI_TYPELIB_PATH "$usr/lib/girepository-1.0"
+set_var GSETTINGS_SCHEMA_DIR "$usr/share/glib-2.0/schemas"
+set_var GIO_MODULE_DIR "$usr/lib/gio-modules"
+set_var GDK_PIXBUF_MODULEDIR "$usr/lib/pixbuf-loaders"
+set_var GDK_PIXBUF_MODULE_FILE "${XDG_RUNTIME_DIR:-/tmp}/diskalog-pixbuf-$(id -u).cache"
+set_var GST_PLUGIN_SYSTEM_PATH_1_0 "$usr/lib/gstreamer-1.0"
+set_var GST_PLUGIN_SCANNER_1_0 "$usr/lib/gst-plugin-scanner"
+set_var GST_REGISTRY_1_0 "${XDG_CACHE_HOME:-$HOME/.cache}/diskalog/gstreamer.bin"
+export DISKALOG_BUNDLE_VARS
+# The loaders are listed with full paths, and the AppImage is mounted in a new one each time.
+"$usr/bin/gdk-pixbuf-query-loaders" > "$GDK_PIXBUF_MODULE_FILE" 2>/dev/null || true
+exec "$usr/bin/python3" -m diskalog "$@"

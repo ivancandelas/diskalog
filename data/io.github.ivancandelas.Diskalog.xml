@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-diskalog">
+    <comment>Diskalog catalog</comment>
+    <comment xml:lang="es">Catálogo de Diskalog</comment>
+    <sub-class-of type="application/vnd.sqlite3"/>
+    <glob pattern="*.diskalog"/>
+    <glob pattern="*.gtktalog"/>
+  </mime-type>
+</mime-info>

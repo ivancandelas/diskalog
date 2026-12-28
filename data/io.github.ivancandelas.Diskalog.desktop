@@ -1,0 +1,21 @@
+[Desktop Entry]
+Type=Application
+Name=Diskalog
+GenericName=Disk Catalog
+GenericName[es]=Catálogo de discos
+GenericName[fr]=Catalogue de disques
+GenericName[de]=Datenträgerkatalog
+GenericName[it]=Catalogo di dischi
+GenericName[pt_BR]=Catálogo de discos
+Comment=Catalog your disks and browse them while they are disconnected
+Comment[es]=Catalogue sus discos y explórelos aunque estén desconectados
+Comment[fr]=Cataloguez vos disques et parcourez-les même déconnectés
+Comment[de]=Datenträger katalogisieren und durchsuchen, auch wenn sie nicht angeschlossen sind
+Comment[it]=Cataloga i tuoi dischi e sfogliali anche quando sono scollegati
+Comment[pt_BR]=Catalogue seus discos e navegue por eles mesmo desconectados
+Exec=diskalog %f
+Icon=io.github.ivancandelas.Diskalog
+Categories=GNOME;GTK;Utility;Archiving;
+Keywords=disk;catalog;cd;dvd;usb;disco;catálogo;
+MimeType=application/x-diskalog;
+StartupNotify=true

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.ivancandelas.Diskalog</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-2.0-or-later</project_license>
+  <name>Diskalog</name>
+  <summary>Catalog your disks and browse them while they are disconnected</summary>
+  <summary xml:lang="es">Catalogue sus discos y explórelos aunque estén desconectados</summary>
+  <description>
+    <p>Diskalog keeps a list of everything on your USB disks, CDs, DVDs and folders, so you can browse and search it later without connecting them. It is based on the original GTKtalog (1999–2005) and imports its catalogs.</p>
+    <p xml:lang="es">Diskalog guarda la lista de todo lo que hay en sus discos USB, CD, DVD y carpetas, para explorarla y buscar en ella más tarde sin conectarlos. Se basa en el GTKtalog original (1999–2005) e importa sus catálogos.</p>
+  </description>
+  <launchable type="desktop-id">io.github.ivancandelas.Diskalog.desktop</launchable>
+  <url type="homepage">https://github.com/ivancandelas/diskalog</url>
+  <url type="bugtracker">https://github.com/ivancandelas/diskalog/issues</url>
+  <developer id="io.github.ivancandelas"><name>Ivan Candelas</name></developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-28"/>
+  </releases>
+</component>
