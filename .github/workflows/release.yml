@@ -32,13 +32,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: make appimage
-      - name: Try it on a system without GTK
-        run: |
-          docker run --rm -v "$PWD/dist:/dist:ro" debian:13 sh -c '
-            cd /tmp && /dist/*.AppImage --appimage-extract >/dev/null
-            APPDIR=/tmp/squashfs-root
-            sed "s/-m diskalog/-c \"import diskalog.probe, diskalog.scanner, PIL.Image, mutagen; from diskalog import libarchive; assert libarchive.available()\"/" \
-              $APPDIR/AppRun > $APPDIR/check && HOME=/tmp APPDIR=$APPDIR sh $APPDIR/check'
+      - name: Try it on a system without GTK or Python
+        run: packaging/appimage/check.sh
       - uses: actions/upload-artifact@v7
         with:
           name: appimage
